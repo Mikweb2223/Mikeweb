@@ -22,7 +22,10 @@ export default function App(){
   <a className="btn" href="#book" onClick={e=>jump(e,"book")}>Book a call</a></aside></div>)}
  <main id="top">
  <div className="hero"><div className="wrap">
-  <div className="in"><h1>Websites and AI systems <em>built to be trusted.</em></h1>
+  <div className="in"><h1>
+  Professional Websites &amp; Landing Pages
+  <em> Built to Help Businesses Grow.</em>
+</h1>
    <p className="lead">I’m {CONFIG.name}, an {CONFIG.role}. I help businesses launch fast, accessible websites and put AI to work answering customers and removing repetitive tasks.</p>
    <div className="cta"><a className="btn" href="#book">Book a call</a><a className="btn ghost" href="#work">View my work <Arrow/></a></div></div>
   <div className="mock in photo" style={{animationDelay:".2s"}}><img src={portrait} alt={"Portrait of "+CONFIG.name} width="900" height="1125" /><div className="bub q">Do you build custom booking systems?</div><div className="bub">Yes. Tell me what you need and I’ll outline the approach.</div></div>
