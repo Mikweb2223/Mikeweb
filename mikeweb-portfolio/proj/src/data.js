@@ -4,7 +4,8 @@ import ankiopoint from './assets/ankiopoint.jpg'
 import luxe from './assets/luxe.jpg'
 
 /* ---- EDIT THESE ---- */
-export const CONFIG={name:"Adefioye Micheal Adeleke",role:"AI and web developer",email:"hello@yourdomain.com",phone:"0906 885 5268",wa:"2349068855268",
+export const CONFIG={name:"Adefioye Micheal Adeleke",role:"Web Developer and Website Designer",
+email:"michealadefioye94@gmail.com",   phone:"0906 885 5268",wa:"2349068855268",
 socials:[{n:"WhatsApp",u:"https://wa.me/2349068855268"},{n:"LinkedIn",u:"https://www.linkedin.com/in/adefioye-micheal-26294a39a"},{n:"GitHub",u:"https://github.com/Mikweb2223"},{n:"X",u:"https://x.com/AdefioyeMichea5"},{n:"TikTok",u:"https://www.tiktok.com/@mickey.website"}]};
 export const PROJECTS=[
 {t:"CareerMap",k:"Frontend development",d:"Career platform that helps users navigate their professional journeys, with responsive sign-in, onboarding and dashboard screens. Built with a team, with me as frontend developer.",u:"https://orbit-circle.vercel.app/",img:careermap},
