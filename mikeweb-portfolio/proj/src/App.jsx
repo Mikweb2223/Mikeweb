@@ -23,10 +23,10 @@ export default function App(){
  <main id="top">
  <div className="hero"><div className="wrap">
   <div className="in"><h1>
-  Frontend Developer in Nigeria
-  <em> Websites That Turn Visitors Into Customers.</em>
+  AI & Web Developer
+  <em> Building Smarter Digital Experiences.</em>
 </h1>
-   <p className="lead">I’m {CONFIG.name}, the developer behind Mikeweb. I build responsive business websites and landing pages that help brands explain what they offer, earn trust and turn interested visitors into customer enquiries.</p>
+   <p className="lead">I’m {CONFIG.name}, the developer behind Mikeweb. I combine web development and AI to build modern websites, useful web applications and intelligent digital solutions that help businesses solve problems and work smarter.</p>
    <div className="cta"><a className="btn" href="#book">Book a call</a><a className="btn ghost" href="#work">View my work <Arrow/></a></div></div>
   <div className="mock in photo" style={{animationDelay:".2s"}}><img src={portrait} alt={"Portrait of "+CONFIG.name} width="900" height="1125" /><div className="bub q">Do you build custom booking systems?</div><div className="bub">Yes. Tell me what you need and I’ll outline the approach.</div></div>
  </div></div>
