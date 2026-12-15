@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe69a"/><stop offset=".48" stop-color="#d7b477"/><stop offset="1" stop-color="#a87525"/></linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#24201b"/><stop offset="1" stop-color="#080807"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <path d="M0 0H340L0 190ZM1200 630H860l340-190Z" fill="#d7b477" opacity=".12"/>
+  <path d="M0 0H1200M0 630H1200" stroke="url(#gold)" stroke-width="5"/>
+  <text x="600" y="250" text-anchor="middle" fill="url(#gold)" font-family="Arial, Helvetica, sans-serif" font-size="156" font-weight="800" letter-spacing="-10">MKW</text>
+  <path d="M300 286H900" stroke="url(#gold)" stroke-width="4" stroke-linecap="round"/>
+  <text x="600" y="390" text-anchor="middle" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="86" font-weight="700">Mikeweb</text>
+  <text x="600" y="465" text-anchor="middle" fill="#e7c77e" font-family="Arial, Helvetica, sans-serif" font-size="36" letter-spacing="3">AI &amp; WEB DEVELOPER IN NIGERIA</text>
+  <text x="600" y="535" text-anchor="middle" fill="#d7d2ca" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="5">BUILD  •  INNOVATE  •  GROW</text>
+</svg>
