@@ -31,15 +31,15 @@ export default function App(){
   <div className="mock in photo" style={{animationDelay:".2s"}}><img src={portrait} alt={"Portrait of "+CONFIG.name} width="900" height="1125" /><div className="bub q">Do you build custom booking systems?</div><div className="bub">Yes. Tell me what you need and I’ll outline the approach.</div></div>
  </div></div>
  <section id="about"><div className="wrap about">
-  <div><h2>I build for the business behind the website</h2>
+  <div><h2>AI & Web Development for Businesses</h2>
    <p>I’m Adefioye Micheal Adeleke, an AI & Web Developer in Nigeria and the person behind Mikeweb. I build responsive business websites, landing pages and web applications that help brands establish a clear online presence and turn visitors into enquiries.</p>
    <p>My background in Business Education helps me think beyond appearance. I consider how a business communicates its offer, earns customer trust and guides people towards taking action. I bring that perspective together with practical web development, database management and technical problem-solving.</p>
    <p>My work includes business websites and interactive web platforms. I also founded MicHost, a blood donation platform connecting donors and hospitals, with the goal of making donation more accessible and better organised.</p>
    <p>When we work together, you speak directly with the developer building your solution. I focus on understanding the problem first, agreeing on a clear scope and delivering technology that serves a practical purpose.</p></div>
   <dl className="facts"><div><dt>Education</dt><dd>Ekiti State University, Business Education</dd></div><div><dt>Training</dt><dd>Internship at Circo Digital Academy; training at NIIT</dd></div><div><dt>Technical skills</dt><dd>Web development, database management, technical problem-solving</dd></div><div><dt>Founder</dt><dd>MicHost, a blood donation platform</dd></div><div><dt>Values</dt><dd>Teamwork, integrity, accountability, continuous improvement</dd></div></dl></div></section>
- <section id="services" className="alt"><div className="wrap"><div className="head"><h2>What I build</h2><p>Three focused services, delivered by one person you can speak to directly.</p></div>
+ <section id="services" className="alt"><div className="wrap"><div className="head"><h2>Web Development Services</h2><p>Three focused services, delivered by one person you can speak to directly.</p></div>
   <div className="grid3">{SERVICES.map(s=>(<div className="svc" key={s[0]}><h3>{s[0]}</h3><p>{s[1]}</p></div>))}</div></div></section>
- <section id="work"><div className="wrap"><div className="head"><h2>Selected work</h2><p>A few recent projects. Each opens the live site.</p></div>
+ <section id="work"><div className="wrap"><div className="head"><h2>Website & Web Application Projects</h2><p>A few recent projects. Each opens the live site.</p></div>
   <div className="work">{PROJECTS.map(p=>(<a className="card" key={p.t} href={p.u} target="_blank" rel="noopener noreferrer">{p.img?(<div className="thumb shot"><img src={p.img} alt={"Screenshot of the "+p.t+" website"} loading="lazy" /></div>):(<div className="thumb" aria-hidden="true"><span></span><span></span><span style={{width:"80%"}}></span><span style={{width:"60%"}}></span></div>)}
    <div className="c"><small>{p.k}</small><h3>{p.t}</h3><p>{p.d}</p><b>View project <Arrow/></b></div></a>))}</div></div></section>
  <section id="process" className="alt"><div className="wrap"><div className="head"><h2>How we’ll work together</h2></div>
